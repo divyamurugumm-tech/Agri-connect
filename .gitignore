@@ -1,0 +1,27 @@
+# Dependencies & virtual environments
+node_modules/
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend build output
+frontend/dist/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
